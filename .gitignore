@@ -1,0 +1,21 @@
+# Maven
+target/
+
+# Java
+*.class
+
+# IntelliJ IDEA
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+*.iml
+
+# macOS
+.DS_Store
+
+# Local environment and secrets
+.env
+.env.*
+application-local.properties
+application-local.yml
