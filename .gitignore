@@ -19,3 +19,9 @@ target/
 .env.*
 application-local.properties
 application-local.yml
+
+# Maven build output
+target/
+
+# IDE-specific files
+.idea/
